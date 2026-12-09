@@ -1,3 +1,5 @@
+import os
+
 import httpx
 from model.modelo_estudiante import Estudiante
 class EstudianteService:
@@ -6,6 +8,7 @@ class EstudianteService:
     token:str
     USERNAME="user1"
     PASSWORD="user1"
+    passw=os.getenv("USER_DB")
     def __init__(self):
         self.token=self.obtener_token()
     def obtener_token(self):
